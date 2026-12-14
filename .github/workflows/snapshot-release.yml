@@ -13,6 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: rundeck-plugins/.github/.github/actions/setup-java@main
+        with:
+          java-version: '21'
       - name: Build with Gradle
         run: ./gradlew build
       - name: Get Release Version

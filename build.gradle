@@ -3,7 +3,7 @@ plugins {
     id 'java'
 }
 
-group 'org.rundeck.plugins'
+group = 'org.rundeck.plugins'
 
 ext.rundeckPluginVersion = '1.2'
 ext.publishName = "Git Plugin ${project.version}"
