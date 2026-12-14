@@ -3,7 +3,7 @@ plugins {
     id 'java'
 }
 
-group 'org.rundeck.plugins'
+group = 'org.rundeck.plugins'
 
 ext.rundeckPluginVersion = '1.2'
 ext.publishName = "Git Plugin ${project.version}"
@@ -17,8 +17,8 @@ ext.developers = [
 
 
 java {
-    sourceCompatibility = JavaVersion.VERSION_17
-    targetCompatibility = JavaVersion.VERSION_17
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
     withJavadocJar()
     withSourcesJar()
 }
